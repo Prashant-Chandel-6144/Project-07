@@ -1,0 +1,99 @@
+/* Base Theme & Reset */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1a120e; /* Deep espresso / almost black */
+  color: #f4eadd; /* Creamy milk/chai text */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.app-title {
+  text-align: center;
+  color: #d4a373; /* Warm amber/cinnamon */
+  font-size: 3rem;
+  margin-bottom: 3rem;
+  letter-spacing: 2px;
+}
+
+/* 
+  Grid Layout for Quotes 
+  Using 'auto-fill' instead of 'auto-fit' prevents the 
+  bottom quotes from stretching to fill the whole screen.
+*/
+.quotes-grid {
+  display: grid;
+  /* Increasing 300px to 450px makes the cards much longer/wider */
+  grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+  gap: 2.5rem; 
+  margin-bottom: 3rem;
+}
+/* Individual Quote Card Styling */
+.quote-card {
+  background-color: #2c1e16; /* Lighter roast brown */
+  border: 1px solid #4a3324;
+  border-left: 5px solid #d4a373; /* Amber accent line */
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.quote-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
+  border-color: #d4a373;
+}
+
+.quote-content {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  font-style: italic;
+  margin: 0 0 1.5rem 0;
+  color: #eaddd0; /* Soft cream */
+}
+
+.quote-author {
+  margin: 0;
+  text-align: right;
+  font-weight: 600;
+  color: #d4a373; /* Amber accent */
+  font-size: 1.1rem;
+}
+
+/* Button Styling */
+.button-container {
+  text-align: center;
+  margin-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+.next-btn {
+  background-color: #d4a373; /* Cinnamon / Amber */
+  color: #1a120e; /* Espresso text */
+  border: none;
+  padding: 1rem 2.5rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+  box-shadow: 0 4px 10px rgba(212, 163, 115, 0.3);
+}
+
+.next-btn:hover {
+  background-color: #e6b885; /* Lighter amber on hover */
+}
+
+.next-btn:active {
+  transform: scale(0.95);
+}
