@@ -14,6 +14,7 @@ function App() {
       })
       .catch((err) => console.log(err));
   }, [page]);
+  console.log(randomQuotes);
 
   const quotesList = randomQuotes?.data || [];
 
@@ -32,7 +33,7 @@ function App() {
       </div>
 
       <div className="button-container">
-        <button className="next-btn" onClick={() => setPage((prev) => prev + 1)}>
+        <button className="next-btn" onClick={() => setPage((Math.random() * 30 )+ 1)}>
           Next Cup of Quotes →
         </button>
       </div>
